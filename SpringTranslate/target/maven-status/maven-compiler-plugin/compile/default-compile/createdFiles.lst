@@ -1,0 +1,12 @@
+SpringTranslateApi\config\MongoConfig.class
+SpringTranslateApi\config\RestTemplateConfig.class
+SpringTranslateApi\model\dto\TranslationResponse.class
+SpringTranslateApi\repository\AIRecordRepository.class
+SpringTranslateApi\service\TranslationConsumer.class
+SpringTranslateApi\exception\TranslationServiceException.class
+SpringTranslateApi\config\KafkaConfig.class
+SpringTranslateApi\model\dto\TranslationRequest.class
+SpringTranslateApi\service\OllamaTranslationService.class
+SpringTranslateApi\model\dto\AIRecord.class
+SpringTranslateApi\SpringTranslateApplication.class
+SpringTranslateApi\exception\GlobalException.class

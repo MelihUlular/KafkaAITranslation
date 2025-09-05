@@ -1,0 +1,12 @@
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\config\KafkaConfig.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\config\MongoConfig.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\config\RestTemplateConfig.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\exception\GlobalException.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\exception\TranslationServiceException.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\model\dto\AIRecord.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\model\dto\TranslationRequest.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\model\dto\TranslationResponse.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\repository\AIRecordRepository.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\service\OllamaTranslationService.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\service\TranslationConsumer.java
+C:\Users\ulula\OneDrive\Masaüstü\SpringTranslate\src\main\java\SpringTranslateApi\SpringTranslateApplication.java
